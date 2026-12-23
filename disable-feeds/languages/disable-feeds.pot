@@ -1,32 +1,38 @@
-# Copyright (C) 2016 Disable Feeds
+# Copyright (C) 2026 Disable Feeds
 # This file is distributed under the same license as the Disable Feeds package.
 msgid ""
 msgstr ""
-"Project-Id-Version: Disable Feeds 1.4.4\n"
+"Project-Id-Version: Disable Feeds 1.4.5\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/disable-feeds\n"
-"POT-Creation-Date: 2016-12-02 07:54:52+00:00\n"
+"POT-Creation-Date: 2026-12-23 00:00:00+00:00\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"PO-Revision-Date: 2016-MO-DA HO:MI+ZONE\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
+"X-Domain: disable-feeds\n"
 
-#: disable-feeds.php:46
+#: disable-feeds.php:84
+msgid "Disable Feeds Plugin"
+msgstr ""
+
+#: disable-feeds.php:122
 msgid "The <em>Disable Feeds</em> plugin is active, By default, all feeds are disabled, and all requests for feeds are redirected to the corresponding HTML content. You can tweak this behaviour below."
 msgstr ""
 
-#: disable-feeds.php:47
+#: disable-feeds.php:123
 msgid "Redirect feed requests to corresponding HTML content"
 msgstr ""
 
-#: disable-feeds.php:48
+#: disable-feeds.php:124
 msgid "Issue a Page Not Found (404) error for feed requests"
 msgstr ""
 
-#: disable-feeds.php:49
+#: disable-feeds.php:125
 msgid "Do not disable the <strong>global post feed</strong> and <strong>global comment feed</strong>"
 msgstr ""
+
 #. Plugin Name of the plugin/theme
 msgid "Disable Feeds"
 msgstr ""
@@ -34,4 +40,3 @@ msgstr ""
 #. Description of the plugin/theme
 msgid "Disable all RSS/Atom feeds on your WordPress site."
 msgstr ""
-
